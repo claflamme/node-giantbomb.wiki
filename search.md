@@ -6,7 +6,6 @@ The search API is a little bit weird, so I'm including these "gotchas" that I've
 
 - **Searching multiple resources may return too many results.** Because the API performs separate queries for each resource (instead of a join), the limit is applied to each individual resource instead of the entire result set. That means if you search 2 resources, specify a limit of 10 per page, and both resources have 10 results, you'll get 20 results in your response. See [this forums post](http://www.giantbomb.com/forums/api-developers-3017/search-endpoint-returning-wrong-number-of-results-1790194/) for details.
 - **Results cannot be sorted.** This is related to the previous point. Because resources are queried separately, it's not currently possible to sort results by a specific field (e.g. by date or alphabetically), even if you're only searching one resource.
-- **Results cannot be (reliably) paginated**. Again, related to the first point. Because page lengths may vary per page, you can't predict which page will be the last one programmatically...unless you go through them all.
 
 
 ## search(q, config, callback)
