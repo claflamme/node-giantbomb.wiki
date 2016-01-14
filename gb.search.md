@@ -3,13 +3,8 @@
 Searches the database for a given query string. This method can be configured to search any or all valid resources, and to select which fields are returned. The default behaviour is to search all resources and return all fields.
 
 ```js
-var config = {
-  resources: ['game', 'franchise'],
-  fields: ['id', 'name']
-};
-
-gb.search('mass effect', config, function(err, res, body) {
-  console.log(body);
+gb.search('mass effect', {}, function(err, res, body) {
+  console.log(body.results);
 });
 ```
 
