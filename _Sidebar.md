@@ -1,1 +1,1 @@
-- [search](search.md)
+- [search](search)
