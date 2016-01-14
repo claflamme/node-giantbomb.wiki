@@ -1,5 +1,4 @@
-- [Home](Home)
-- [Getting Started](Getting-Started)
+[Home](Home)
 
 Methods
 - [search](search)
