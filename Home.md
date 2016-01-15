@@ -1,6 +1,8 @@
-These docs should not be considered an authoritative source on the GiantBomb API. They are meant to serve as a simplified, supplemental reference that is easier to browse and more welcoming to novice or beginner programmers.
+**These docs should not be considered an authoritative reference for the GiantBomb API.** They only apply to this library. That said, any known quirks or bugs in the API are included for the sake of developer happiness.
 
-If you're an intermediate or professional programmer, the raw HTTP API docs are available at http://www.giantbomb.com/api/documentation.
+If you find any bugs, have any problems, or want to ask anything at all, feel free to [create an issue](https://github.com/claflamme/node-giantbomb/issues).
+
+The raw API docs are available from GiantBomb at http://www.giantbomb.com/api/documentation.
 
 ## Getting Started
 
