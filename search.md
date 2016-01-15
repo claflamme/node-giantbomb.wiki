@@ -1,4 +1,16 @@
-Searches the database for a given query string. This method can be configured to search any or all valid resources, and to select which fields are returned. The default behaviour is to search all resources and return all fields.
+## search(q, config, callback)
+
+Searches the database for a given query string. This method can be configured to search any or all valid resources. The default behaviour is to search everything.
+
+**If you only want to search one resource, don't use this method.** It has some issues that prevent it from returning results ordered by relevance or popularity. Use a resource's search method instead (e.g. `searchGames`) for better results.
+
+```js
+gb.search('mass effect', {}, function(err, res, body) {
+  console.log(body.results);
+});
+```
+
+---
 
 ###### API Problems
 
@@ -7,20 +19,15 @@ The search API is a little bit weird, so I'm including these "gotchas" that I've
 - **Searching multiple resources may return too many results.** Because the API performs separate queries for each resource (instead of a join), the limit is applied to each individual resource instead of the entire result set. That means if you search 2 resources, specify a limit of 10 per page, and both resources have 10 results, you'll get 20 results in your response. See [this forums post](http://www.giantbomb.com/forums/api-developers-3017/search-endpoint-returning-wrong-number-of-results-1790194/) for details.
 - **Results cannot be sorted.** This is related to the previous point. Because resources are queried separately, it's not currently possible to sort results by a specific field (e.g. by date or alphabetically), even if you're only searching one resource.
 
-
-## search(q, config, callback)
-
-```js
-gb.search('mass effect', {}, function(err, res, body) {
-  console.log(body.results);
-});
-```
+---
 
 #### Arguments
 
 - `q` - The query string to search for.
 - `config` - A plain key-value map for configuring search results.
 - `callback(err, res, body)` - A callback invoked when the request is complete.
+
+---
 
 #### Config Object
 
@@ -30,6 +37,8 @@ The config argument can be used to further refine the search results. Possible o
 - `page=1` The page of the results to display.
 - `resources` An array of resource types that acts as a whitelist. Returns results of any resource type if none are specified. See below for allowed types.
 - `fields` An array of field names to be returned with each result. Returns all fields if none are specified. The _resource_type_ field will always appear on search results.
+
+---
 
 #### Valid Resources
 
