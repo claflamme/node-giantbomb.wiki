@@ -3,7 +3,7 @@
 Returns detailed information about a game. This method returns **a lot** of information so I would advise you to specifically request only the fields you need.
 
 ```js
-gb.game(16909, {}, function(err, res, body) {
+gb.game(16909, {}, (err, res, body) => {
   // Returns all fields for the game.
   console.log(body.results);
 });
@@ -21,11 +21,9 @@ gb.game(16909, {}, function(err, res, body) {
 
 #### Config Object
 
-The config argument is used to refine the results. Right now, the only option the API provides is for selecting which fields to return.
+- `fields` An array that whitelists which fields will be returned. I would very much advise using this to only return the data you need.
 
-- `fields` An array that whitelists which fields will be returned. I would very much advise you use this to only return the data you need.
-
-You can find the full list of available feeds [here](http://www.giantbomb.com/api/documentation#toc-0-14).
+You can find the full list of available fields [here](http://www.giantbomb.com/api/documentation#toc-0-14).
 
 ---
 
@@ -34,11 +32,12 @@ You can find the full list of available feeds [here](http://www.giantbomb.com/ap
 ##### Returning only the name and wiki URL for a game:
 
 ```js
-var config = {
-  fields: [ 'name', 'site_detail_url' ]
+const config = {
+  fields: ['name', 'site_detail_url'],
 };
 
-gb.game(16909, config, function(err, res, body) {
+gb.game(16909, config, (err, res, body) => {
+  // Returns all fields for the game.
   console.log(body.results);
 });
 ```
