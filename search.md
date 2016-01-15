@@ -1,8 +1,8 @@
 ### search(q, config, callback)
 
-Searches the database for a given query string. This method can be configured to search any or all valid resources. The default behaviour is to search everything.
+Searches the database for a given query string. This method can be configured to search across multiple resource types at once. The default behaviour is to search everything.
 
-**If you only want to search one resource, don't use this method.** It has some issues that prevent it from returning results ordered by relevance or popularity. Use a resource's search method instead (e.g. `searchGames`) for better results.
+**If you only want to search one resource, don't use this method.** GiantBomb's search API has some issues that prevent it from returning results ordered by relevance or popularity. Use a resource's search method instead (e.g. `searchGames`) for better results.
 
 ```js
 gb.search('mass effect', {}, function(err, res, body) {
@@ -12,7 +12,7 @@ gb.search('mass effect', {}, function(err, res, body) {
 
 ---
 
-###### API Problems
+#### API Problems
 
 The search API is a little bit weird, so I'm including these "gotchas" that I've encountered in the past. There's nothing this package can do to resolve them as they're problems with the API itself, sorry.
 
