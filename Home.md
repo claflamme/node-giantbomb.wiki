@@ -1,4 +1,4 @@
-**These docs should not be considered an authoritative reference for the GiantBomb API.** They only apply to this library. That said, any known quirks or bugs in the API are included for the sake of developer happiness.
+**These docs are not an authoritative reference for the GiantBomb API.** They only apply to this library. That said, any known quirks or bugs in the API are included for the sake of developer happiness.
 
 If you find any bugs, have any problems, or want to ask anything at all, feel free to [create an issue](https://github.com/claflamme/node-giantbomb/issues).
 
