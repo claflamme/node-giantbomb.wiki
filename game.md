@@ -9,11 +9,15 @@ gb.game(16909, {}, function(err, res, body) {
 });
 ```
 
+---
+
 #### Arguments
 
 - `gameId` - The resource ID of the desired game.
 - `config` - An object refining the results that are returned.
 - `callback(err, res, body)` - A callback function invoked when the request is complete.
+
+---
 
 #### Config Object
 
@@ -22,6 +26,8 @@ The config argument is used to refine the results. Right now, the only option th
 - `fields` An array that whitelists which fields will be returned. I would very much advise you use this to only return the data you need.
 
 You can find the full list of available feeds [here](http://www.giantbomb.com/api/documentation#toc-0-14).
+
+---
 
 #### Examples
 
