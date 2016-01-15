@@ -16,4 +16,3 @@ gb.showGame(16909, function(err, res, body) {
   // Display details for Mass Effect.
 });
 ```
-
