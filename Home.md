@@ -22,6 +22,9 @@ gb.showGame(16909, function(err, res, body) {
 #### Method Names
 Methods on the `gb` object are named after their corresponding endpoints. For example, the `gb.game()` method fetches data from the API's `/game` endpoint.
 
+#### Config
+Most methods accept a `config` argument that customizes the results. If this argument is allowed, it *must* be specified, even if it's empty. The rationale is that `{}` is obviously a config object at first glance, whereas `null` could be anything (plus memory is cheap, so let's live it up).
+
 #### Callbacks
 Every method that fetches data takes a function as its final argument. Once the request is completed, the function is called with 3 arguments, `(err, res, body)`.
 
