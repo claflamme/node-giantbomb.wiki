@@ -1,4 +1,4 @@
-## search(q, config, callback)
+### search(q, config, callback)
 
 Searches the database for a given query string. This method can be configured to search any or all valid resources. The default behaviour is to search everything.
 
