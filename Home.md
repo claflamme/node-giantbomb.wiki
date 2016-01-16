@@ -1,12 +1,12 @@
-**These docs are not an authoritative reference for the GiantBomb API.** They only apply to this library. That said, any known quirks or bugs in the API are included for the sake of developer happiness.
+**These docs are not an authoritative reference for the Giant Bomb API.** They only apply to this library. That said, any known quirks or bugs in the API are included for the sake of developer happiness.
 
-If you find any bugs, have any problems, or want to ask anything at all, feel free to [create an issue](https://github.com/claflamme/node-giantbomb/issues).
+If you find any bugs, have any problems, or want to ask anything at all, feel free to [create an issue](https://github.com/claflamme/node-giantbomb/issues) or message [hogonalog](http://www.giantbomb.com/profile/hogonalog/) on Giant Bomb.
 
-The raw API docs are available from GiantBomb at http://www.giantbomb.com/api/documentation.
+The raw API docs are available from Giant Bomb at http://www.giantbomb.com/api/documentation.
 
 ## Getting Started
 
-Before you begin, you'll need to get a GiantBomb API key. The key will be sent with every request you make. If you don't have an API key, you can get one from http://giantbomb.com/api.
+Before you begin, you'll need to get a Giant Bomb API key. The key will be sent with every request you make. If you don't have an API key, you can get one from http://giantbomb.com/api.
 
 This package exposes a single function that returns a new client object. Just pass in your API key and start fetching data!
 
