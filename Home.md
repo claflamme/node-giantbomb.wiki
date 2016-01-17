@@ -10,7 +10,7 @@ This package exposes a single function that returns a new client object. Just pa
 const giantbomb = require('giantbomb');
 const gb = giantbomb('API_KEY_HERE');
 
-gb.showGame(16909, (err, res, body) => {
+gb.game(16909, (err, res, body) => {
   // Display details for Mass Effect.
 });
 ```
