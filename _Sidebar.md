@@ -1,5 +1,5 @@
-- [Home](Home)
-- Games
+- **[Home](Home)**
+- **Games**
   - [game](game)
   - [games](games)
   - [searchGames](searchGames)
