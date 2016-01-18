@@ -1,7 +1,5 @@
 **These docs are not an authoritative reference for the Giant Bomb API.** The definitive API docs are [available on Giant Bomb](http://www.giantbomb.com/api/documentation). That said, any known quirks or bugs in the API are listed here for the sake of developer happiness.
 
-If you find any bugs, have any problems, or want to ask anything at all, feel free to [create an issue](https://github.com/claflamme/node-giantbomb/issues) or message [hogonalog](http://www.giantbomb.com/profile/hogonalog/) on Giant Bomb.
-
 ## Getting Started
 
 This package exposes a single function that returns a new client object. Just pass in your API key and start fetching data!
