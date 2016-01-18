@@ -1,5 +1,6 @@
 - [Home](Home)
-- Methods
-  - [search](search)
+- Games
   - [game](game)
   - [games](games)
+  - [searchGames](searchGames)
+- [search](search)
