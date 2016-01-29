@@ -1,10 +1,10 @@
-Many resources that return a **list** of results can be filtered to refine the data. For example, you could get a list of games where the title contains the string _"assassin"_, or retrieve specific games by including their IDs.
+Many resources that return a **list** of results can be filtered to refine the data. For example, you can get a list of games where the title contains _"assassin"_, or retrieve specific games by including their IDs.
 
-You can specify filters as a property of the `config` argument for methods that accept it.
+You can specify filters in the `config` argument for methods that accept it.
 
 ## Basic Filters
 
-The simplest filter the API provides is for a field having a certain value. The following is equivalent to the `searchGames` method without any special configuration:
+The simplest filter the API provides is for a field having a certain value. The following is equivalent to the `searchGames` method with no configuration:
 
 ```js
 const config = {
