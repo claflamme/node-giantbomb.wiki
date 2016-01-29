@@ -18,7 +18,7 @@ If you don't have an API key, you can get one at http://giantbomb.com/api.
 ## Conventions
 
 #### Config
-Most methods accept a `config` argument that customizes the results. If this argument is allowed, it *must* be specified, even if it's empty. The rationale is that it's easier to understand at a glance: `{}` is obviously an empty config object, whereas `null` could be anything.
+Most methods accept a `config` argument that customizes the results. If this argument is allowed, it *must* be specified - even if it's empty. At a glance, `{}` is obviously an empty config object, whereas `null` could be anything.
 
 #### Callbacks
 Every method that fetches data takes a function as its final argument. Once the request is completed, the function is called with 3 arguments, `(err, res, body)`.
