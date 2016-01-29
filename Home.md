@@ -17,9 +17,6 @@ If you don't have an API key, you can get one at http://giantbomb.com/api.
 
 ## Conventions
 
-#### Method Names
-Methods on the `gb` object are named after their corresponding endpoints. For example, the `gb.game()` method fetches data from the API's `/game` endpoint.
-
 #### Config
 Most methods accept a `config` argument that customizes the results. If this argument is allowed, it *must* be specified, even if it's empty. The rationale is that it's easier to understand at a glance: `{}` is obviously an empty config object, whereas `null` could be anything.
 
