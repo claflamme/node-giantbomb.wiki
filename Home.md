@@ -10,6 +10,7 @@ const gb = giantbomb('API_KEY_HERE');
 
 gb.game(16909, (err, res, body) => {
   // Display details for Mass Effect.
+  console.log(body.results);
 });
 ```
 
