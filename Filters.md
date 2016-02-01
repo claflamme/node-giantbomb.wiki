@@ -49,7 +49,7 @@ const config = {
 };
 
 gb.games(config, (err, res, body) => {
-  // Returns a list of games for the iPhone and iPad.
+  // A list of games released on the iPhone or iPad.
   console.log(body.results);
 });
 ```
