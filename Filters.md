@@ -39,7 +39,7 @@ gb.games(config, (err, res, body) => {
 ```
 
 ## Joined Data
-You can also filter on the IDs of joined data. Keep in mind that when specifying multiple IDs in this way, the API **always** uses OR logic, not AND:
+You can also filter on the IDs of joined data. When specifying multiple IDs in this way, the API **always** uses OR logic, not AND:
 
 ```js
 const config = {
