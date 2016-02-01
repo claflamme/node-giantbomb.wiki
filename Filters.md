@@ -1,4 +1,4 @@
-Many resources that return a **list** of results can be filtered to refine the data. For example, you can get a list of games where the title contains _"assassin"_, or retrieve specific games by including their IDs.
+Many resources that return a **list** of results can be filtered to refine the data. For example, you can get a list of games where the title contains _"assassin"_, or retrieve specific groups of games by including their IDs.
 
 Not all fields can be filtered, and not all resources have the same fields. Be sure to check the [official API docs](http://www.giantbomb.com/api/documentation) when in doubt.
 
