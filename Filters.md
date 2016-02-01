@@ -38,7 +38,21 @@ gb.games(config, (err, res, body) => {
 });
 ```
 
-Keep in mind that when specifying multiple IDs in filters, the API **always** uses OR logic, not AND.
+### Joined Data
+You can also filter on the IDs of joined data. Keep in mind that when specifying multiple IDs in filters, the API **always** uses OR logic, not AND:
+
+```js
+const config = {
+  filters: [
+    { field: 'platform', value: [96, 121] }
+  ]
+};
+
+gb.games(config, (err, res, body) => {
+  // Returns a list of games for the iPhone and iPad.
+  console.log(body.results);
+});
+```
 
 ## Date Filters
 
