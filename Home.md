@@ -14,7 +14,7 @@ This package exposes a single function that returns a new client object. Just pa
 const giantbomb = require('giantbomb');
 const gb = giantbomb('API_KEY_HERE');
 
-gb.games.getById(16909, (err, res, body) => {
+gb.games.getById(16909, (err, res, json) => {
   // Display details for Mass Effect.
   console.log(body.results);
 });
