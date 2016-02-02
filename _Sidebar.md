@@ -1,6 +1,3 @@
 - **[Home](Home)**
-- **Games**
-  - [game](game)
+- **Resources**
   - [games](games)
-  - [searchGames](searchGames)
-- [search](search)
