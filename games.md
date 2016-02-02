@@ -1,36 +1,43 @@
-### games(config, callback)
+## Methods
 
-Returns a paginated list of games. This is a pretty customizable method so check out the details of the `config` argument below.
+- [`getById`](#getById)
+- [`list`](#list)
+- [`listById`](#listById)
+- [`search`](#search)
 
-By default, it returns games sorted by the number of user reviews in descending order (i.e. most popular).
+---
+
+### getById(gameId, config, callback)
+
+Returns detailed information about a game. This method returns **a lot** of information so I would advise specifically requesting only the fields you need.
 
 ```js
-const config = {
-  fields: ['name'],
-};
-
-gb.games(config, (err, res, body) => {
-  // Returns the names of the 10 most reviewed games.
-  console.log(body.results);
+gb.games.getById(16909, {}, (err, res, json) => {
+  // Returns all fields for the game.
+  console.log(json);
 });
 ```
 
----
-
 #### Arguments
 
-- `config` - An object containing refinement options for the results (see below).
-- `callback(err, res, body)` - A function invoked when the request is complete.
-
----
+- `gameId` - The resource ID of the desired game.
+- `config` - An object to configure the response.
+- `callback(err, res, json)` - A function invoked when the request is completed.
 
 #### Config Object
 
-The following is a list of possible keys for the `config` object and their default values where applicable.
+- `fields` An array that whitelists which fields will be returned. You can find the full list of available fields [here](http://www.giantbomb.com/api/documentation#toc-0-14).
 
-- **`perPage`**:`10` The number of results to return per page.
-- **`page`**:`1` Page to return results for.
-- **`fields`** Array of fields to return for each result (e.g. name, id).
-- **`sortBy`**:`'number_of_user_reviews'` Name of a field to sort results by.
-- **`sortDir`**:`desc` The direction by which to sort the given field. Either 'asc' or 'desc'.
-- **`filters`**: An array of filter objects that refine results.
+#### Examples
+
+##### Returning only the name and URL for a game:
+
+```js
+const config = {
+  fields: ['name', 'site_detail_url'],
+};
+
+gb.games.getById(16909, config, (err, res, json) => {
+  console.log(json.results);
+});
+```
