@@ -1,3 +1,4 @@
-- **[Home](Home)**
-- **Resources**
+- [Home](Home)
+- [Filters](Filters)
+- Resources
   - [games](games)
