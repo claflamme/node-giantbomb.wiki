@@ -11,7 +11,9 @@
 Returns detailed information about a game. This method returns **a lot** of information so I would advise specifically requesting only the fields you need.
 
 ```js
-gb.games.getById(16909, {}, (err, res, json) => {
+const config = {};
+
+gb.games.getById(16909, config, (err, res, json) => {
   // Returns all fields for the game.
   console.log(json);
 });
