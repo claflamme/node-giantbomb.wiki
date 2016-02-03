@@ -15,7 +15,7 @@ const config = {
   ]
 };
 
-gb.games(config, (err, res, body) => {
+gb.games.list(config, (err, res, body) => {
   // All the Mass Effect games
   console.log(body.results);
 });
@@ -32,7 +32,7 @@ const config = {
   ]
 };
 
-gb.games(config, (err, res, body) => {
+gb.games.list(config, (err, res, body) => {
   // Two results - Mass Effect 1 and 2.
   console.log(body.results);
 });
@@ -48,7 +48,7 @@ const config = {
   ]
 };
 
-gb.games(config, (err, res, body) => {
+gb.games.list(config, (err, res, body) => {
   // A list of games released on the iPhone or iPad.
   console.log(body.results);
 });
@@ -71,7 +71,7 @@ const config = {
   ]
 };
 
-gb.games(config, (err, res, body) => {
+gb.games.list(config, (err, res, body) => {
   // Games added since June 2015.
   console.log(body);
 });
@@ -93,7 +93,7 @@ const config = {
   ]
 };
 
-gb.games(config, (err, res, body) => {
+gb.games.list(config, (err, res, body) => {
   body.results.forEach((result) => {
     // Mass Effect: Galaxy
     // Mass Effect Datapad
