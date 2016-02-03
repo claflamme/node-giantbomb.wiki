@@ -1,11 +1,10 @@
 #### Methods
 
-- [`getById()`](#getbyid)
+- [`get()`](#get)
 - [`list()`](#list)
-- [`listById()`](#listById)
 - [`search()`](#search)
 
-## getById()
+## get()
 
 ##### `gb.games.getById(gameId, config, callback)`
 
@@ -37,7 +36,9 @@ Returns a paginated list of games. This is a very customizable method - results 
 By default, results are sorted by `number_of_user_reviews` so the most popular games are at the top of the list. This slightly slows the results, but it's the desired functionality for almost every implementation I've seen.
 
 ```js
-gb.games.list({}, (err, res, json) => {
+const config = {};
+
+gb.games.list(config, (err, res, json) => {
   console.log(json);
 });
 ```
@@ -63,3 +64,23 @@ gb.games.list({}, (err, res, json) => {
 ##### Filterable Fields:
 
 `aliases`, `date_added`, `date_last_updated`, `expected_release_month`, `expected_release_quarter`, `expected_release_year`, `id`, `name`, `number_of_user_reviews`, `original_release_date`, `platforms`
+
+## search()
+
+##### `gb.games.search(q, config, callback)`
+
+This is a convenience method that is almost identical to `list()`. The only difference is that this method takes a search query as its first argument.
+
+The query string is then used to filter the `name` field, acting as a search for games by title. You could accomplish the same thing using a filter with `list`, but this is a bit more readable.
+
+```js
+const config = {};
+
+gb.games.search('mass effect', config, (err, res, json) => {
+  console.log(json);
+});
+```
+
+### Config Object
+
+All config options and their defaults are the same as the `list()` method. The sortable and filterable fields are the same as well.
