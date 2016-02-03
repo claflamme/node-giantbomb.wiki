@@ -1,0 +1,1 @@
+**Need help?** [Open an issue](https://github.com/claflamme/node-giantbomb/issues) on GitHub or message [hogonalog](http://www.giantbomb.com/profile/hogonalog/) on Giant Bomb.
