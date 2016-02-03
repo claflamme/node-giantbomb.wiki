@@ -6,14 +6,14 @@
 
 ## get()
 
-##### `gb.games.getById(gameId, config, callback)`
+##### `gb.games.get(gameId, config, callback)`
 
 Returns detailed information about a game. This method returns **a lot** of information so I would advise specifically requesting only the fields you need.
 
 ```js
 const config = {};
 
-gb.games.getById(16909, config, (err, res, json) => {
+gb.games.get(16909, config, (err, res, json) => {
   // Returns all fields for the game.
   console.log(json);
 });
