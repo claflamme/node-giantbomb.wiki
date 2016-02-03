@@ -69,3 +69,11 @@ gb.games.list(config, (err, res, json) => {
 - `sortBy='number_of_user_reviews'` Name of the field to sort results by.
 - `sortDir='desc'` Direction to sort by ('asc' or 'desc').
 - `filters` An array of filters to apply to the results. See the section on [Filters](Filters) for details.
+
+##### Sortable Fields:
+
+`date_added`, `date_last_updated`, `id`, `name`, `number_of_user_reviews`, `original_game_rating`, `original_release_date`
+
+##### Filterable Fields:
+
+`aliases`, `date_added`, `date_last_updated`, `expected_release_month`, `expected_release_quarter`, `expected_release_year`, `id`, `name`, `number_of_user_reviews`, `original_release_date`, `platforms`
