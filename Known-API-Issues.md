@@ -12,5 +12,5 @@ If you know of any problems not listed here, please open an issue or, better yet
 
 ## reviews
 
-- Review objects do not have an `id` field when returned from the **/reviews** endpoint.
+- Review objects do not have an `id` field when returned from the **/reviews** or **/review/{id}** endpoint.
 - You can't perform a useful search on reviews since the `deck` and `description` fields are not filterable (understandable, as it's difficult data to index efficiently).
