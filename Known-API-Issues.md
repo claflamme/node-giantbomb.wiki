@@ -1,4 +1,4 @@
-This page is a list of known issues with the Giant Bomb API. These issues are outside the scope of this package and must be addressed by the developers at Giant Bomb/CBS Interactive.
+The issues listed here are outside the scope of this package and must be addressed by the developers at Giant Bomb/CBS Interactive. Not all items listed are bugs - some items document missing functionality, and some are working as intended but behave unusually nonetheless.
 
 If you know of any problems not listed here, please open an issue or, better yet, make a post in the [Giant Bomb API Developers forum](http://www.giantbomb.com/forums/api-developers-3017/).
 
