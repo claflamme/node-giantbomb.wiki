@@ -4,7 +4,7 @@ If you know of any problems not listed here, please open an issue or, better yet
 
 ## platforms
 
-- Sorting by the `install_base` field does not work correctly. The numbers are sorted "alphabetically" i.e. all numbers starting with 1 come first, then all with 2, etc (1, 100, 11, 2, 20, 3).
+- Sorting by the `install_base` field does not work correctly. The numbers are sorted "alphabetically" i.e. all numbers starting with 1 come first, then all with 2, etc (1, 100, 11, 2, 20, 3). [[post](http://www.giantbomb.com/forums/api-developers-3017/platforms-endpoint-sorting-incorrectly-by-install--1791497/#1)]
 
 ## reviews
 
