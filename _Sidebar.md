@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Known API Issues](Known-API-Issues)
 - [Filters](Filters)
 - Resources
   - [games](games)
