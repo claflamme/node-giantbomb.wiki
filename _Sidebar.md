@@ -2,3 +2,4 @@
 - [Filters](Filters)
 - Resources
   - [games](games)
+  - [platforms](platforms)
