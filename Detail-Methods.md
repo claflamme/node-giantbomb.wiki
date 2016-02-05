@@ -13,6 +13,9 @@ All `get()` methods share the same set of options, which are passed in via the `
 #### Example
 
 ```js
+// This example uses `gb.games.get()`, but the format is the same for
+// all resource types.
+
 const config = {
   fields: ['id', 'name', 'site_detail_url']
 };
