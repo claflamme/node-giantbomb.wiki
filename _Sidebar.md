@@ -5,3 +5,4 @@
   - [games](games)
   - [platforms](platforms)
   - [companies](companies)
+  - [reviews](reviews)
