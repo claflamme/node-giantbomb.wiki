@@ -1,12 +1,10 @@
 #### Methods
 
-- [`get()`](#get)
-- [`list()`](#list)
-- [`search()`](#search)
+- [`platforms.get()`](#platformsget)
+- [`platforms.list()`](#platformslist)
+- [`platforms.search()`](#platformssearch)
 
-## get()
-
-##### `gb.platforms.getById(platformId, config, callback)`
+## platforms.get()
 
 Returns detailed information about a platform. 
 
@@ -20,17 +18,15 @@ gb.platforms.get(1, config, (err, res, json) => {
 
 ### Arguments
 
-- `platformId` - The platform's ID.
-- `config` - An object to configure the response.
-- `callback(err, res, json)` - A function invoked when the request is completed.
+1. `platformId` - The platform's ID.
+2. `config` - An object to configure the response.
+3. `callback(err, res, json)` - A function invoked when the request is completed.
 
 ### Config Object
 
 - `fields` An array that whitelists which fields will be returned. You can find the full list of available fields [here](http://www.giantbomb.com/api/documentation#toc-0-26).
 
-## list()
-
-##### `gb.platforms.list(config, callback)`
+## platforms.list()
 
 Returns a paginated list of game platforms. Results can be sorted and filtered.
 
@@ -46,8 +42,8 @@ gb.platforms.list(config, (err, res, json) => {
 
 ### Arguments
 
-- `config` - An object to configure the response.
-- `callback(err, res, json)` - A function invoked when the request is completed.
+1. `config` - An object to configure the response.
+2. `callback(err, res, json)` - A function invoked when the request is completed.
 
 ### Config Object
 
@@ -66,9 +62,7 @@ gb.platforms.list(config, (err, res, json) => {
 
 The same as Sortable fields, with the addition of `company`.
 
-## search()
-
-##### `gb.platforms.search(q, config, callback)`
+## platforms.search()
 
 This is a convenience method that is almost identical to `list()`. The only difference is that this method takes a search query as its first argument.
 
@@ -79,6 +73,12 @@ gb.platforms.search('playstation', config, (err, res, json) => {
   console.log(json);
 });
 ```
+
+### Arguments
+
+1. `q` - A search query, used to filter by name.
+2. `config` - An object to configure the response.
+3. `callback(err, res, json)` - A function invoked when the request is complete.
 
 ### Config Object
 
