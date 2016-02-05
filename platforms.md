@@ -20,7 +20,7 @@ gb.platforms.get(1, config, (err, res, json) => {
 
 ### Arguments
 
-- `platformId` - The platform's resource ID.
+- `platformId` - The platform's ID.
 - `config` - An object to configure the response.
 - `callback(err, res, json)` - A function invoked when the request is completed.
 
@@ -32,9 +32,9 @@ gb.platforms.get(1, config, (err, res, json) => {
 
 ##### `gb.platforms.list(config, callback)`
 
-Returns a paginated list of game platforms. This is a very customizable method - results can be sorted and filtered in quite a few ways.
+Returns a paginated list of game platforms. Results can be sorted and filtered.
 
-Currently, results are not sorted by default. They should ideally be sorted by `install_base`, but there is [a bug](http://www.giantbomb.com/forums/api-developers-3017/platforms-endpoint-sorting-incorrectly-by-install--1791497) when sorting by that field.
+Currently, results are not sorted by default. They should ideally be sorted by `install_base`, but there is [an API bug](http://www.giantbomb.com/forums/api-developers-3017/platforms-endpoint-sorting-incorrectly-by-install--1791497) when sorting by that field.
 
 ```js
 const config = {};
