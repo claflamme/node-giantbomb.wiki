@@ -12,10 +12,12 @@ If you know of any problems not listed here, please open an issue or, better yet
 
 ## reviews
 
-- Review objects do not have an `id` field when returned from the **/reviews** or **/review/{id}** endpoint.
+- Review objects do not have an `id` field when returned from the **/reviews** endpoint.
 - You can't perform a useful search on reviews since the `deck` and `description` fields are not filterable (understandable, as it's difficult data to index efficiently).
 - Filtering reviews by a game (i.e. "show me reviews for game X") causes a 500 error. [[post](http://www.giantbomb.com/forums/api-developers-3017/filtering-reviews-by-game-returns-500-error-1791576)]
 
 ## user_reviews
 
+- User review objects do not have an `id` field when returned from the **/user_reviews** endpoint.
+- Also not searchable, since `deck` and `description` are not filterable.
 - Filtering user reviews by a specific game doesn't work. The results still contain all user reviews for all games.
