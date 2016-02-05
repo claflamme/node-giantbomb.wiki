@@ -62,8 +62,7 @@ gb.companies.list(config, (err, res, json) => {
 
 ##### Filterable Fields:
 
-`abbreviation`, `date_added`, `date_founded`, `date_last_updated`, `id`, `location_city`, `location_country`,
-`location_state`, `name`
+The same as sortable fields.
 
 ## companies.search()
 
@@ -76,6 +75,12 @@ gb.companies.search('double fine', config, (err, res, json) => {
   console.log(json);
 });
 ```
+
+### Arguments
+
+1. `q` - A search query, used to filter by name.
+2. `config` - An object to configure the response.
+3. `callback(err, res, json)` - A function invoked when the request is complete.
 
 ### Config Object
 
