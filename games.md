@@ -77,6 +77,12 @@ gb.games.search('mass effect', config, (err, res, json) => {
 });
 ```
 
+### Arguments
+
+1. `q` - A search query, used to filter by name.
+2. `config` - An object to configure the response.
+3. `callback(err, res, json)` - A function invoked when the request is complete.
+
 ### Config Object
 
 All config options and their defaults are the same as the `list()` method. The sortable and filterable fields are the same as well.
