@@ -25,3 +25,7 @@ If you know of any problems not listed here, please open an issue or, better yet
 ## game_ratings
 
 - Getting ratings from more than one rating board doesn't work. Getting them from one or all rating boards works, though.
+
+## genres
+
+- The **/genres** endpoint doesn't allow any filtering or sorting, not even by name.
