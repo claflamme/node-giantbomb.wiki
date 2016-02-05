@@ -1,9 +1,9 @@
+> **Note:** Reviews can't be meaningfully searched since the `deck` and `description` fields are not filterable.
+
 #### Methods
 
 - [`reviews.get()`](#reviewsget)
 - [`reviews.list()`](#reviewslist)
-
-> **Note:** Reviews can't be meaningfully searched since the `deck` and `description` fields are not filterable.
 
 ## reviews.get()
 
