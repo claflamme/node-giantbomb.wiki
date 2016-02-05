@@ -1,12 +1,10 @@
 #### Methods
 
-- [`get()`](#get)
-- [`list()`](#list)
-- [`search()`](#search)
+- [`games.get()`](#gamesget)
+- [`games.list()`](#gameslist)
+- [`games.search()`](#gamessearch)
 
-## get()
-
-##### `gb.games.get(gameId, config, callback)`
+## games.get()
 
 Returns detailed information about a game. This method returns **a lot** of information so I would advise specifically requesting only the fields you need.
 
@@ -29,9 +27,7 @@ gb.games.get(16909, config, (err, res, json) => {
 
 - `fields` An array that whitelists which fields will be returned. You can find the full list of available fields [here](http://www.giantbomb.com/api/documentation#toc-0-14).
 
-## list()
-
-##### `gb.games.list(config, callback)`
+## games.list()
 
 Returns a paginated list of games. This is a very customizable method - results can be sorted and filtered in quite a few ways. I **highly recommend** returning only the fields that you need, since fields with relational data really slow down the results.
 
@@ -67,9 +63,7 @@ gb.games.list(config, (err, res, json) => {
 
 `aliases`, `date_added`, `date_last_updated`, `expected_release_month`, `expected_release_quarter`, `expected_release_year`, `id`, `name`, `number_of_user_reviews`, `original_release_date`, `platforms`
 
-## search()
-
-##### `gb.games.search(q, config, callback)`
+## games.search()
 
 This is a convenience method that is almost identical to `list()`. The only difference is that this method takes a search query as its first argument.
 
