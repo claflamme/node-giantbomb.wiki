@@ -4,3 +4,4 @@
 - Resources
   - [games](games)
   - [platforms](platforms)
+  - [companies](companies)
