@@ -1,10 +1,10 @@
 #### Methods
 
-- [`get()`](#get)
-- [`list()`](#list)
-- [`search()`](#search)
+- [`companies.get()`](#companiesget)
+- [`companies.list()`](#companieslist)
+- [`companies.search()`](#companiessearch)
 
-## get()
+## companies.get()
 
 Returns detailed information about a company. This method can return **a lot** of information so request only the fields you need.
 
@@ -29,7 +29,7 @@ gb.companies.get(1, config, (err, res, json) => {
 
 - `fields` An array of fields to be returned. You can find the full list of available fields [here](http://www.giantbomb.com/api/documentation#toc-0-8).
 
-## list()
+## companies.list()
 
 Returns a paginated list of companies. Results can be sorted and filtered. By default, results are sorted alphabetically.
 
@@ -65,7 +65,7 @@ gb.companies.list(config, (err, res, json) => {
 `abbreviation`, `date_added`, `date_founded`, `date_last_updated`, `id`, `location_city`, `location_country`,
 `location_state`, `name`
 
-## search()
+## companies.search()
 
 This is a convenience method that is almost identical to `list()`. The only difference is that this method takes a search query as its first argument, which is used to filter results by name.
 
