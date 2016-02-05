@@ -6,3 +6,4 @@
   - [platforms](platforms)
   - [companies](companies)
   - [reviews](reviews)
+  - [userReviews](userReviews)
