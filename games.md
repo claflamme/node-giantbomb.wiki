@@ -57,7 +57,7 @@ gb.games.list(config, (err, res, json) => {
 - `perPage=10` Number of results to include per page.
 - `sortBy='number_of_user_reviews'` Name of the field to sort results by.
 - `sortDir='desc'` Direction to sort by ('asc' or 'desc').
-- `filters` An array of filters to apply to the results. See the section on [Filters](Filters) for details.
+- `filters` An array of filters to apply to the results. See the [Filters](Filters) page for details.
 
 ##### Sortable Fields:
 
