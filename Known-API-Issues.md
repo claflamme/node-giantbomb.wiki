@@ -21,3 +21,7 @@ If you know of any problems not listed here, please open an issue or, better yet
 - User review objects do not have an `id` field when returned from the **/user_reviews** endpoint.
 - Also not searchable, since `deck` and `description` are not filterable.
 - Filtering user reviews by a specific game doesn't work. The results still contain all user reviews for all games.
+
+## game_ratings
+
+- Getting ratings from more than one rating board doesn't work. Getting them from one or all rating boards works, though.
