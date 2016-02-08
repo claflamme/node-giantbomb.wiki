@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Known API Issues](Known-API-Issues)
+- [Configuring Requests](Configuring-Requests)
 - [Filters](Filters)
 - Resources
   - [games](games)
