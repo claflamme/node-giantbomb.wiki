@@ -17,15 +17,11 @@ gb.games.get(16909, config, (err, res, json) => {
 });
 ```
 
-### Arguments
+#### Arguments
 
-- `gameId` - The resource ID of the desired game.
-- `config` - An object to configure the response.
-- `callback(err, res, json)` - A function invoked when the request is completed.
-
-### Config Object
-
-- `fields` An array that whitelists which fields will be returned. You can find the full list of available fields [here](http://www.giantbomb.com/api/documentation#toc-0-14).
+- `gameId` The resource ID of the desired game.
+- `config` An object to configure the response. See [this section](../Configuring-Requests) for details.
+- `callback(err, res, json)` A function invoked when the request is completed.
 
 ## games.list()
 
@@ -41,19 +37,14 @@ gb.games.list(config, (err, res, json) => {
 });
 ```
 
-### Arguments
+#### Arguments
 
-- `config` - An object to configure the response.
-- `callback(err, res, json)` - A function invoked when the request is completed.
+- `config` An object to configure the response. See [this section](../Configuring-Requests) for details.
+- `callback(err, res, json)` A function invoked when the request is completed.
 
-### Config Object
+#### Config Defaults
 
-- `fields` An array of fields to return for each game. Default is all fields.
-- `page=1` Number of the page of results to return.
-- `perPage=10` Number of results to include per page.
-- `sortBy='number_of_user_reviews'` Name of the field to sort results by.
-- `sortDir='desc'` Direction to sort by ('asc' or 'desc').
-- `filters` An array of filters to apply to the results. See the [Filters](Filters) page for details.
+By default, games are sorted in descending order by the `number_of_user_reviews` field. This functions something like a popularity index, so the most well known games show up at the top of the list.
 
 ##### Sortable Fields:
 
@@ -65,9 +56,7 @@ gb.games.list(config, (err, res, json) => {
 
 ## games.search()
 
-This is a convenience method that is almost identical to `list()`. The only difference is that this method takes a search query as its first argument.
-
-The query string is then used to filter the `name` field, acting as a search for games by title. You could accomplish the same thing using a filter with `list`, but this is a bit more readable.
+This is a convenience method that is almost identical to `list()`. The only difference is that this method takes a search query as its first argument. 
 
 ```js
 const config = {};
@@ -77,12 +66,8 @@ gb.games.search('mass effect', config, (err, res, json) => {
 });
 ```
 
-### Arguments
+#### Arguments
 
-1. `q` - A search query, used to filter by name.
-2. `config` - An object to configure the response.
-3. `callback(err, res, json)` - A function invoked when the request is complete.
-
-### Config Object
-
-All config options and their defaults are the same as the `list()` method. The sortable and filterable fields are the same as well.
+1. `q` A search query, used to filter by name.
+- `config` An object to configure the response. See [this section](../Configuring-Requests) for details.
+3. `callback(err, res, json)` A function invoked when the request is complete.
