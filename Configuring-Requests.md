@@ -32,16 +32,16 @@ Most methods in this package return multiple results. `list()` and `search()` ar
 
 ### Options
 
-Some methods have default config settings, so check a method's documentation to see how it is configured.
-
-For example, by default, `games.list()` sorts the results by the number of user reviews, so that the most popular games are at the top of the results.
-
 - `fields` An array of field names to include in the response.
 - `page` The page of results you want returned.
 - `perPage` Number of results to include per page.
 - `sortBy` The field name to sort results by.
 - `sortDir` The direction in which to order the results when sorting ("asc" or "desc").
 - `filters` An array of filters to apply to the results, to narrow what is returned. See the [Filters](Filters) page for more details.
+
+Some methods have default config settings, so check a method's documentation to see how it is configured.
+
+For example, by default, `games.list()` sorts the results by the number of user reviews, so that the most popular games are at the top of the results.
 
 ### Example
 
