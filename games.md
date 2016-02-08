@@ -20,7 +20,7 @@ gb.games.get(16909, config, (err, res, json) => {
 #### Arguments
 
 - `gameId` The resource ID of the desired game.
-- `config` An object to configure the response. See [this section](../Configuring-Requests) for details.
+- `config` An object to configure the response. See [this section](Configuring-Requests) for details.
 - `callback(err, res, json)` A function invoked when the request is completed.
 
 ## games.list()
@@ -39,7 +39,7 @@ gb.games.list(config, (err, res, json) => {
 
 #### Arguments
 
-- `config` An object to configure the response. See [this section](../Configuring-Requests) for details.
+- `config` An object to configure the response. See [this section](Configuring-Requests) for details.
 - `callback(err, res, json)` A function invoked when the request is completed.
 
 #### Config Defaults
@@ -69,5 +69,5 @@ gb.games.search('mass effect', config, (err, res, json) => {
 #### Arguments
 
 1. `q` A search query, used to filter by name.
-- `config` An object to configure the response. See [this section](../Configuring-Requests) for details.
+- `config` An object to configure the response. See [this section](Configuring-Requests) for details.
 3. `callback(err, res, json)` A function invoked when the request is complete.
