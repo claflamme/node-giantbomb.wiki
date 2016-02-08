@@ -19,15 +19,11 @@ gb.companies.get(1, config, (err, res, json) => {
 });
 ```
 
-### Arguments
+#### Arguments
 
-1. `companyId` - The company's ID.
-2. `config` - An object to configure the results.
-3. `callback(err, res, json)` - A function invoked when the request is completed.
-
-### Config Object
-
-- `fields` An array of fields to be returned. You can find the full list of available fields [here](http://www.giantbomb.com/api/documentation#toc-0-8).
+1. `companyId` The company's ID.
+2. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+3. `callback(err, res, json)` A function invoked when the request is completed.
 
 ## companies.list()
 
@@ -41,19 +37,10 @@ gb.companies.list(config, (err, res, json) => {
 });
 ```
 
-### Arguments
+#### Arguments
 
-1. `config` - An object to configure the response.
-2. `callback(err, res, json)` - A function invoked when the request is completed.
-
-### Config Object
-
-- `fields` An array of fields to return for each company. Default is all fields.
-- `page=1` Which page of results to return.
-- `perPage=10` Number of results to include per page.
-- `sortBy='name'` Name of the field to sort results by.
-- `sortDir='asc'` Direction to sort by ('asc' or 'desc').
-- `filters` An array of filters to apply to the results. See the section on [Filters](Filters) for details.
+1. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+2. `callback(err, res, json)` A function invoked when the request is completed.
 
 ##### Sortable Fields:
 
@@ -76,12 +63,8 @@ gb.companies.search('double fine', config, (err, res, json) => {
 });
 ```
 
-### Arguments
+#### Arguments
 
-1. `q` - A search query, used to filter by name.
-2. `config` - An object to configure the response.
-3. `callback(err, res, json)` - A function invoked when the request is complete.
-
-### Config Object
-
-All config options and their defaults are the same as the `list()` method. The sortable and filterable fields are the same as well.
+1. `q` A search query, used to filter by name.
+2. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+3. `callback(err, res, json)` A function invoked when the request is complete.
