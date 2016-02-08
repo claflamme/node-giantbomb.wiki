@@ -22,7 +22,7 @@ gb.companies.get(1, config, (err, res, json) => {
 #### Arguments
 
 1. `companyId` The company's ID.
-2. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+2. `config` An object to configure the results. See [this section](Configuring-Requests) for details.
 3. `callback(err, res, json)` A function invoked when the request is completed.
 
 ## companies.list()
@@ -39,7 +39,7 @@ gb.companies.list(config, (err, res, json) => {
 
 #### Arguments
 
-1. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+1. `config` An object to paginate, sort, and filter the results. See [this section](Configuring-Requests) for details.
 2. `callback(err, res, json)` A function invoked when the request is completed.
 
 ##### Sortable Fields:
@@ -66,5 +66,5 @@ gb.companies.search('double fine', config, (err, res, json) => {
 #### Arguments
 
 1. `q` A search query, used to filter by name.
-2. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+2. `config` An object to paginate, sort, and filter the results. See [this section](Configuring-Requests) for details.
 3. `callback(err, res, json)` A function invoked when the request is complete.
