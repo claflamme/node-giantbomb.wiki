@@ -19,7 +19,7 @@ gb.characters.get(5, config, (err, res, json) => {
 
 #### Arguments
 
-1. `characterId` The resource ID of the desired game.
+1. `characterId` The object ID of the desired character.
 2. `config` An object to configure the results. See [this section](Configuring-Requests) for details.
 3. `callback(err, res, json)` A function invoked when the request is completed.
 
