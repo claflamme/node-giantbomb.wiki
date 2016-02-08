@@ -50,7 +50,7 @@ http://www.giantbomb.com/api/documentation#toc-0-9
 
 ## companies.search()
 
-This is a convenience method that is almost identical to `list()`. The only difference is that this method takes a search query as its first argument, which is used to filter results by name.
+This is a convenience method that is almost identical to `companies.list()`. The only difference is that this method takes a search query as its first argument, which is used to filter results by name.
 
 ```js
 const config = {};
