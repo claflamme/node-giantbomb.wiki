@@ -19,7 +19,7 @@ gb.platforms.get(1, config, (err, res, json) => {
 #### Arguments
 
 1. `platformId` The platform's ID.
-2. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+2. `config` An object to configure the results. See [this section](Configuring-Requests) for details.
 3. `callback(err, res, json)` A function invoked when the request is completed.
 
 ## platforms.list()
@@ -38,20 +38,18 @@ gb.platforms.list(config, (err, res, json) => {
 
 #### Arguments
 
-1. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+1. `config` An object to paginate, sort, and filter the results. See [this section](Configuring-Requests) for details.
 2. `callback(err, res, json)` A function invoked when the request is completed.
 
-##### Sortable Fields:
+#### Sorting & Filtering
 
-`abbreviation`, `date_added`, `date_last_updated`, `id`, `install_base`, `name`, `online_support`, `original_price`, `release_date`
+See the [Filters](Filters) section to learn how to filter results, and the official documentation for which fields can be sorted and filtered:
 
-##### Filterable Fields:
-
-The same as Sortable fields, with the addition of `company`.
+http://www.giantbomb.com/api/documentation#toc-0-27
 
 ## platforms.search()
 
-This is a convenience method that is almost identical to `list()`. The only difference is that this method takes a search query as its first argument.
+This is a convenience method that is almost identical to `platforms.list()`. The only difference is that this method takes a search query as its first argument.
 
 ```js
 const config = {};
@@ -64,5 +62,5 @@ gb.platforms.search('playstation', config, (err, res, json) => {
 #### Arguments
 
 1. `q` A search query, used to filter by name.
-2. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+2. `config` An object to paginate, sort, and filter the results. See [this section](Configuring-Requests) for details.
 3. `callback(err, res, json)` A function invoked when the request is complete.
