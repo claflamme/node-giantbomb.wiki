@@ -41,10 +41,6 @@ gb.reviews.list(config, (err, res, json) => {
 1. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
 2. `callback(err, res, json)` A function invoked when the request is completed.
 
-#### Config Defaults
-
-By default, reviews are sorted in descending order by their published date.
-
 ##### Sortable Fields:
 
 `dlc_name`, `game`, `publish_date`, `reviewer`, `score`.
