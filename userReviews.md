@@ -18,15 +18,11 @@ gb.userReviews.get(7967, config, (err, res, json) => {
 });
 ```
 
-### Arguments
+#### Arguments
 
-1. `userReviewId` - The ID of the user review.
-2. `config` - An object to configure the results.
-3. `callback(err, res, json)` - A function invoked when the request is completed.
-
-### Config Object
-
-- `fields` An array of fields to be returned. You can find the full list of available fields [here](http://www.giantbomb.com/api/documentation#toc-0-42).
+1. `userReviewId` The ID of the user review.
+2. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+3. `callback(err, res, json)` A function invoked when the request is completed.
 
 ## userReviews.list()
 
@@ -40,19 +36,10 @@ gb.userReviews.list(config, (err, res, json) => {
 });
 ```
 
-### Arguments
+#### Arguments
 
-1. `config` - An object to configure the response.
-2. `callback(err, res, json)` - A function invoked when the request is completed.
-
-### Config Object
-
-- `fields` An array of fields to return for each user review. Default is all fields.
-- `page=1` Which page of results to return.
-- `perPage=10` Number of results to include per page.
-- `sortBy='date_added'` Name of the field to sort results by.
-- `sortDir='desc'` Direction to sort by ('asc' or 'desc').
-- `filters` An array of filters to apply to the results. See the [Filters](Filters) section for details.
+1. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+2. `callback(err, res, json)` A function invoked when the request is completed.
 
 ##### Sortable Fields:
 
