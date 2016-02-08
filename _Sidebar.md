@@ -3,8 +3,9 @@
 - [Configuring Requests](Configuring-Requests)
 - [Filters](Filters)
 - Resources
+  - [characters][characters
+  - [companies](companies)
   - [games](games)
   - [platforms](platforms)
-  - [companies](companies)
   - [reviews](reviews)
   - [userReviews](userReviews)
