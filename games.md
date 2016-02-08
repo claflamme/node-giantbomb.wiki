@@ -19,9 +19,9 @@ gb.games.get(16909, config, (err, res, json) => {
 
 #### Arguments
 
-- `gameId` The resource ID of the desired game.
-- `config` An object to configure the response. See [this section](Configuring-Requests) for details.
-- `callback(err, res, json)` A function invoked when the request is completed.
+1. `gameId` The resource ID of the desired game.
+2. `config` An object to configure the results. See [this section](Configuring-Requests) for details.
+3. `callback(err, res, json)` A function invoked when the request is completed.
 
 ## games.list()
 
@@ -39,20 +39,18 @@ gb.games.list(config, (err, res, json) => {
 
 #### Arguments
 
-- `config` An object to configure the response. See [this section](Configuring-Requests) for details.
-- `callback(err, res, json)` A function invoked when the request is completed.
+1. `config` An object to paginate, sort, and filter the results. See [this section](Configuring-Requests) for details.
+2. `callback(err, res, json)` A function invoked when the request is completed.
 
 #### Config Defaults
 
 By default, games are sorted in descending order by the `number_of_user_reviews` field. This functions something like a popularity index, so the most well known games show up at the top of the list.
 
-##### Sortable Fields:
+#### Sorting & Filtering
 
-`date_added`, `date_last_updated`, `id`, `name`, `number_of_user_reviews`, `original_game_rating`, `original_release_date`
+See the [Filters](Filters) section to learn how to filter results, and the official documentation for which fields can be sorted and filtered:
 
-##### Filterable Fields:
-
-`aliases`, `date_added`, `date_last_updated`, `expected_release_month`, `expected_release_quarter`, `expected_release_year`, `id`, `name`, `number_of_user_reviews`, `original_release_date`, `platforms`
+http://www.giantbomb.com/api/documentation#toc-0-15
 
 ## games.search()
 
@@ -69,5 +67,5 @@ gb.games.search('mass effect', config, (err, res, json) => {
 #### Arguments
 
 1. `q` A search query, used to filter by name.
-- `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+2. `config` An object to paginate, sort, and filter the results. See [this section](Configuring-Requests) for details.
 3. `callback(err, res, json)` A function invoked when the request is complete.
