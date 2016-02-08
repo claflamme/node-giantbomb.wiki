@@ -61,5 +61,5 @@ gb.games.search('mass effect', config, (err, res, json) => {
 #### Arguments
 
 1. `q` A search query, used to filter by name.
-- `config` An object to configure the response. See [this section](Configuring-Requests) for details.
+2. `config` An object to paginate, sort, and filter the results. See [this section](Configuring-Requests) for details.
 3. `callback(err, res, json)` A function invoked when the request is complete.
