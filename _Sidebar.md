@@ -3,7 +3,7 @@
 - [Configuring Requests](Configuring-Requests)
 - [Filters](Filters)
 - Resources
-  - [characters][characters
+  - [characters](characters)
   - [companies](companies)
   - [games](games)
   - [platforms](platforms)
