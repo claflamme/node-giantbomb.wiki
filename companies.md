@@ -42,14 +42,11 @@ gb.companies.list(config, (err, res, json) => {
 1. `config` An object to paginate, sort, and filter the results. See [this section](Configuring-Requests) for details.
 2. `callback(err, res, json)` A function invoked when the request is completed.
 
-##### Sortable Fields:
+#### Sorting & Filtering
 
-`abbreviation`, `date_added`, `date_founded`, `date_last_updated`, `id`, `location_city`, `location_country`,
-`location_state`, `name`
+See the [Filters](Filters) section to learn how to filter results, and the official documentation for which fields can be sorted and filtered:
 
-##### Filterable Fields:
-
-The same as sortable fields.
+http://www.giantbomb.com/api/documentation#toc-0-9
 
 ## companies.search()
 
