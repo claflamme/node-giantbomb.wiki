@@ -1,8 +1,8 @@
 #### Methods
 
-- `get(gameId, config, callback);`
-- `list(config, callback);`
-- `search(query, config, callback);`
+- `get(gameId, config, callback)`
+- `list(config, callback)`
+- `search(query, config, callback)`
 
 #### Examples
 
