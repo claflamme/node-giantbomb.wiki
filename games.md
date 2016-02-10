@@ -6,10 +6,10 @@
 
 #### Examples
 
-- [Get a single game](get-a-list-of-games)
-- [List all games](list-all-games)
-- [Search games by name](search-games-by-name)
-- [List games by platform](list-games-by-platform)
+- [Get a single game](#get-a-single-game)
+- [List all games](#list-all-games)
+- [Search games by name](#search-games-by-name)
+- [List games by platform](#list-games-by-platform)
 
 ## Get a single game
 
