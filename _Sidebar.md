@@ -1,4 +1,4 @@
-- [Home](Home)
+- [Introduction](Home)
 - [Known API Issues](Known-API-Issues)
 - [Configuring Requests](Configuring-Requests)
 - [Sorting](Sorting)
