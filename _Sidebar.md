@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Known API Issues](Known-API-Issues)
 - [Configuring Requests](Configuring-Requests)
+- [Sorting](Sorting)
 - [Paginating](Paginating)
 - [Filters](Filters)
 - Resources
