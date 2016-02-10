@@ -17,7 +17,7 @@ The `gb` constant will then contain all of the available resources, so you can d
 
 #### Fetching Data
 
-This package provides a `get()` and `list()` method for every supported resource, with `search()` methods where applicable. Methods that fetch a collection of results can be paginated, sorted, and [filtered](Filters) when the API allows.
+This package provides a `get()` and `list()` method for every supported resource, with `search()` methods where applicable. Methods that fetch a collection of results can be [paginated](Paginating), sorted, and [filtered](Filters) when the API allows.
 
 Take a look at the list of resources in the sidebar for some examples.
 
