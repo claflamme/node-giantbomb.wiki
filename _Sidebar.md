@@ -7,6 +7,7 @@
 - Resources
   - [characters](characters)
   - [companies](companies)
+  - [concepts](concepts)
   - [franchises](franchises)
   - [games](games)
   - [platforms](platforms)
