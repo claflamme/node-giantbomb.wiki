@@ -1,10 +1,12 @@
-#### Methods
+## Methods
 
 - `get(companyId, config, callback)`
 - `list(config, callback)`
 - `search(query, config, callback)`
 
-## Get a single company
+## Examples
+
+#### Get a single company
 
 ```js
 gb.companies.get(1, {}, (err, res, json) => {
@@ -13,7 +15,7 @@ gb.companies.get(1, {}, (err, res, json) => {
 });
 ```
 
-## Fetch a list of all companies
+#### Fetch a list of all companies
 
 ```js
 gb.companies.list({}, (err, res, json) => {
@@ -21,7 +23,7 @@ gb.companies.list({}, (err, res, json) => {
 });
 ```
 
-## Search companies by name
+#### Search companies by name
 
 ```js
 gb.companies.search('double fine', {}, (err, res, json) => {
