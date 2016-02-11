@@ -1,16 +1,12 @@
-#### Methods
+## Methods
 
 - `get(characterId, config, callback)`
 - `list(config, callback)`
 - `search(query, config, callback)`
 
-#### Examples
+## Examples
 
-- [Get a single character](#get-a-single-character)
-- [List all characters](#list-all-characters)
-- [Search characters by name](#search-characters-by-name)
-
-## Get a single character
+#### Get a single character
 
 ```js
 gb.characters.get(5, {}, (err, res, json) => {
@@ -19,7 +15,7 @@ gb.characters.get(5, {}, (err, res, json) => {
 });
 ```
 
-## List all characters
+#### List all characters
 
 ```js
 gb.characters.list({}, (err, res, json) => {
@@ -27,7 +23,7 @@ gb.characters.list({}, (err, res, json) => {
 });
 ```
 
-## Search characters by name
+#### Search characters by name
 
 ```js
 gb.games.search('zelda', {}, (err, res, json) => {
