@@ -10,6 +10,7 @@
   - [concepts](concepts)
   - [franchises](franchises)
   - [games](games)
+  - [gameRatings](gameRatings)
   - [platforms](platforms)
   - [reviews](reviews)
   - [userReviews](userReviews)
