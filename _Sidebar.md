@@ -18,5 +18,6 @@
   - [people](people)
   - [platforms](platforms)
   - [ratingBoards](ratingBoards)
+  - [regions](regions)
   - [reviews](reviews)
   - [userReviews](userReviews)
