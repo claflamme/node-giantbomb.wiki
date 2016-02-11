@@ -12,6 +12,7 @@
   - [games](games)
   - [gameRatings](gameRatings)
   - [genres](genres)
+  - [people](people)
   - [platforms](platforms)
   - [ratingBoards](ratingBoards)
   - [reviews](reviews)
