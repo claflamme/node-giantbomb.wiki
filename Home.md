@@ -1,10 +1,12 @@
 **These docs are not an authoritative reference for the Giant Bomb API.** The definitive API docs are [available here](http://www.giantbomb.com/api/documentation). That said, any known quirks or bugs in the API are listed here for the sake of developer happiness.
 
-Make sure you look at [the README](https://github.com/claflamme/node-giantbomb/blob/master/README.md) for installation instructions.
+## Introduction
 
-## Overview
+Installation is through npm, of course:
 
-#### Getting Started
+```
+npm install giantbomb
+```
 
 Once you've installed the package, just require it into a module. The package exports a factory function that creates a new API client:
 
@@ -17,7 +19,7 @@ The `gb` constant will then contain all of the available resources, so you can d
 
 #### Fetching Data
 
-This package provides a `get()` and `list()` method for every supported resource, with `search()` methods where applicable. Methods that fetch a collection of results can be [paginated](Paginating), sorted, and [filtered](Filters) when the API allows.
+This package provides a `get()` and `list()` method for every supported resource, with `search()` methods where applicable. Methods that fetch a collection of results can be [paginated](Paginating), [sorted](Sorting), and [filtered](Filters) when the API allows.
 
 Take a look at the list of resources in the sidebar for some examples.
 
