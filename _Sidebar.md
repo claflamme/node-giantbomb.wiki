@@ -11,6 +11,7 @@
   - [franchises](franchises)
   - [games](games)
   - [gameRatings](gameRatings)
+  - [genres](genres)
   - [platforms](platforms)
   - [reviews](reviews)
   - [userReviews](userReviews)
