@@ -1,50 +1,25 @@
 > **Note:** Reviews can't be meaningfully searched since the `deck` and `description` fields are not filterable.
 
-#### Methods
+## Methods
 
-- [`reviews.get()`](#reviewsget)
-- [`reviews.list()`](#reviewslist)
+- `get(reviewId, config, callback)`
+- `list(config, callback)`
 
-## reviews.get()
+## Examples
 
-Returns the details of a specific review.
+#### Get a single review by ID
 
 ```js
-const config = {};
-
-gb.reviews.get(250, config, (err, res, json) => {
+gb.reviews.get(250, {}, (err, res, json) => {
   // Returns a review for Darksiders.
   console.log(json);
 });
 ```
 
-#### Arguments
-
-1. `reviewId` The ID of the review.
-2. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
-3. `callback(err, res, json)` A function invoked when the request is completed.
-
-## reviews.list()
-
-Returns a paginated list of reviews. Results can be sorted and filtered. By default, results are sorted by `publish_date`, with newest ones first.
+#### List all reviews
 
 ```js
-const config = {};
-
-gb.reviews.list(config, (err, res, json) => {
+gb.reviews.list({}, (err, res, json) => {
   console.log(json);
 });
 ```
-
-#### Arguments
-
-1. `config` An object to configure the response. See [this section](Configuring-Requests) for details.
-2. `callback(err, res, json)` A function invoked when the request is completed.
-
-##### Sortable Fields:
-
-`dlc_name`, `game`, `publish_date`, `reviewer`, `score`.
-
-##### Filterable Fields:
-
-Same as sortable fields.
