@@ -19,5 +19,6 @@
   - [platforms](platforms)
   - [ratingBoards](ratingBoards)
   - [regions](regions)
+  - [releases](releases)
   - [reviews](reviews)
   - [userReviews](userReviews)
