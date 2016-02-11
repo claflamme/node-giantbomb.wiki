@@ -1,17 +1,12 @@
-#### Methods
+## Methods
 
 - `get(gameId, config, callback)`
 - `list(config, callback)`
 - `search(query, config, callback)`
 
-#### Examples
+## Examples
 
-- [Get a single game](#get-a-single-game)
-- [List all games](#list-all-games)
-- [Search games by name](#search-games-by-name)
-- [List games by platform](#list-games-by-platform)
-
-## Get a single game
+#### Get a single game
 
 ```js
 gb.games.get(16909, {}, (err, res, json) => {
@@ -20,7 +15,7 @@ gb.games.get(16909, {}, (err, res, json) => {
 });
 ```
 
-## List all games
+#### List all games
 
 ```js
 gb.games.list({}, (err, res, json) => {
@@ -28,7 +23,7 @@ gb.games.list({}, (err, res, json) => {
 });
 ```
 
-## Search games by name
+#### Search games by name
 
 ```js
 gb.games.search('mass effect', {}, (err, res, json) => {
@@ -36,7 +31,7 @@ gb.games.search('mass effect', {}, (err, res, json) => {
 });
 ```
 
-## List games by platform
+#### List games by platform
 
 To list by multiple platforms, you can set `value` to an array of IDs, instead.
 
