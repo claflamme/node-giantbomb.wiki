@@ -28,6 +28,6 @@ gb.gameRatings.list({}, (err, res, json) => {
 
 ```js
 gb.gameRatings.search('esrb', {}, (err, res, json) => {
-  console.log(json.results);
+  console.log(json);
 });
 ```
