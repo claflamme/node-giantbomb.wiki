@@ -5,6 +5,7 @@
 - [Paginating](Paginating)
 - [Filters](Filters)
 - Resources
+  - [accessories](accessories)
   - [characters](characters)
   - [companies](companies)
   - [concepts](concepts)
