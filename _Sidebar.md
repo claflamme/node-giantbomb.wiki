@@ -20,5 +20,8 @@
   - [ratingBoards](ratingBoards)
   - [regions](regions)
   - [releases](releases)
+  - [themes](themes)
   - [reviews](reviews)
   - [userReviews](userReviews)
+  - [videos](videos)
+  - [videoTypes](videoTypes)
