@@ -6,7 +6,7 @@ You can specify filters in the `config` argument for methods that accept it.
 
 ## Basic Filters
 
-The simplest filter the API provides is for a field having a certain value. The following is equivalent to the `searchGames` method with no configuration:
+The simplest filter the API provides is for a field having a certain value:
 
 ```js
 const config = {
