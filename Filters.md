@@ -1,14 +1,12 @@
+Many resources that return a **list** of results can be filtered to refine the data. For example, you can get a list of games where the title contains _"assassin"_, or retrieve specific groups of games by including their IDs.
+
+This section uses games for examples because they support all filter types. Not all fields can be filtered, and not all resources have the same fields. Be sure to check the [official API docs](http://www.giantbomb.com/api/documentation) when in doubt.
+
 - [Basic Filters](#basic-filters)
 - [Filtering By IDs](#filtering-by-ids)
 - [Joined Data](#joined-data)
 - [Date Filters](#date-filters)
 - [Multiple Filters](#multiple-filters)
-
-Many resources that return a **list** of results can be filtered to refine the data. For example, you can get a list of games where the title contains _"assassin"_, or retrieve specific groups of games by including their IDs.
-
-This section uses games for examples because they support all filter types. Not all fields can be filtered, and not all resources have the same fields. Be sure to check the [official API docs](http://www.giantbomb.com/api/documentation) when in doubt.
-
-You can specify filters in the `config` argument for methods that accept it.
 
 ## Basic Filters
 
