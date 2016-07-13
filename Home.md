@@ -1,6 +1,6 @@
 **These docs are not an authoritative reference for the Giant Bomb API.** The definitive API docs are [available here](http://www.giantbomb.com/api/documentation). That said, any known quirks or bugs in the API are listed here for the sake of developer happiness.
 
-## Introduction
+## Installation
 
 Installation is through npm, of course:
 
@@ -17,20 +17,22 @@ const gb = giantbomb('YOUR_API_KEY');
 
 The `gb` constant will then contain all of the available resources, so you can do things like `gb.games.get(...)`. If you don't have an API key, you can get one from Giant Bomb [here](http://giantbomb.com/api/).
 
-#### Fetching Data
+## Fetching Data
 
-This package provides a `get()` and `list()` method for every supported resource, with `search()` methods where applicable. Methods that fetch a collection of results can be [paginated](Paginating), [sorted](Sorting), and [filtered](Filters) when the API allows.
+There are `get()` and `list()` methods for every supported resource, with `search()` methods where applicable. List results can be [paginated](Paginating), [sorted](Sorting), and [filtered](Filters) when the API allows.
 
 Take a look at the list of resources in the sidebar for some examples.
 
-#### Configuration
+## Configuring Requests
 
-All methods accept a `config` argument that customizes the results. See the [Configuring Requests](Configuring-Requests) section for more info.
+All methods accept a `config` argument that customizes the results.
 
-#### Callbacks
+See the [Configuring Requests](Configuring-Requests) section for more info.
+
+## Callbacks
 
 The final argument for each method is a callback function. Once the request is completed, the function is called with 3 arguments, `(err, res, json)`.
 
 - `err` Contains a throwable error object if there was an unexpected problem with the request. A "problem" means the actual HTTP request failed, not that there were no results found or something. If everything is fine, it will be set to `null`.
 - `res` Contains the HTTP response object. This contains things like the HTTP status code, the hostname and path, and other details about the response from the server.
-- `json` The JSON results returned from the server, as a JS object. You can actually get this from `res.body`, but the [request](https://github.com/request/request) library returns it as a convenience if you want to name it something more descriptive.
+- `json` The JSON results returned from the server, as a JS object.
