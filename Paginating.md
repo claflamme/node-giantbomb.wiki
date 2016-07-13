@@ -1,4 +1,4 @@
-Paginating through collections of results is simple and can be done through the `config` argument for list-style methods. Just set a `page` property in the config and make the request:
+Paginating through results can be done with the `config` argument for list methods. Just set a `page` property in the config and make the request:
 
 ```js
 const config = { page: 1 };
