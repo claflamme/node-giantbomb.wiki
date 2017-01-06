@@ -25,7 +25,7 @@ Take a look at the list of resources in the sidebar for some examples.
 
 ## Configuring Requests
 
-All methods accept a `config` argument that customizes the results.
+All methods accept an optional `config` argument that customizes the results.
 
 See the [Configuring Requests](Configuring-Requests) section for more info.
 
