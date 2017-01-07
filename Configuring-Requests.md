@@ -1,6 +1,4 @@
-All methods take a `config` object that can be used to paginate, sort, and filter results to your liking. You can also select which fields should be returned - for some resources, returning only the required fields can drastically speed up requests.
-
-Remember that **`config` is always a required argument**, even if the request isn't configured. This makes for a more consistent, predictable interface.
+All methods take an optional `config` object that can be used to paginate, sort, and filter results to your liking. You can also select which fields should be returned - for some resources, returning only the required fields can drastically speed up requests.
 
 ## Configuring `get()`
 
