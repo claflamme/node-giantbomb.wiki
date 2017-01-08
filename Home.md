@@ -8,14 +8,13 @@ Installation is through npm, of course:
 npm install giantbomb
 ```
 
-Once you've installed the package, just require it into a module. The package exports a factory function that creates a new API client:
+The package exports a function that creates a new API client:
 
 ```js
 const giantbomb = require('giantbomb');
 const gb = giantbomb('YOUR_API_KEY');
 ```
-
-The `gb` constant will then contain all of the available resources, so you can do things like `gb.games.get(...)`. If you don't have an API key, you can get one from Giant Bomb [here](http://giantbomb.com/api/).
+If you don't have an API key, you can get one from Giant Bomb [here](http://giantbomb.com/api/).
 
 ## Fetching Data
 
