@@ -10,7 +10,7 @@ This section uses games for examples because they support all filter types. Not 
 
 ## Basic Filters
 
-The simplest filter the API provides is for a field having a certain value:
+The simplest filter is for fields that contain a certain value:
 
 ```js
 const config = {
