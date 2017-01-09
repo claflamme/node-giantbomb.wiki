@@ -1,15 +1,15 @@
 ## Methods
 
-- `get(accessoryId, config, callback)`
-- `list(config, callback)`
-- `search(query, config, callback)`
+- `get(accessoryId, [config], callback)`
+- `list([config], callback)`
+- `search(query, [config], callback)`
 
 ## Examples
 
 #### Get a single accessory's details
 
 ```js
-gb.accessories.get(95, {}, (err, res, json) => {
+gb.accessories.get(95, (err, res, json) => {
   // Returns details for the Steam Controller.
   console.log(json);
 });
@@ -18,7 +18,7 @@ gb.accessories.get(95, {}, (err, res, json) => {
 #### Fetch a paginated list of accessories
 
 ```js
-gb.accessories.list({}, (err, res, json) => {
+gb.accessories.list((err, res, json) => {
   console.log(json);
 });
 ```
@@ -26,7 +26,7 @@ gb.accessories.list({}, (err, res, json) => {
 #### Search accessories by name
 
 ```js
-gb.accessories.search('wii', {}, (err, res, json) => {
+gb.accessories.search('wii', (err, res, json) => {
   console.log(json);
 });
 ```
