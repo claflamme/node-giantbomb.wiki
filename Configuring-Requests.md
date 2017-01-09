@@ -24,9 +24,9 @@ gb.games.get(16909, config, (err, res, json) => {
 
 ```
 
-## Configuring `list()` and similar
+## Configuring `list()` and`search()`
 
-Most methods in this package return multiple results. `list()` and `search()` are examples of such, and allow a fair bit of configuration.
+Most resources allow you to return collections of multiple results using methods like `list()` and `search()`. These methods allow a fair bit of configuration.
 
 ### Options
 
@@ -37,7 +37,7 @@ Most methods in this package return multiple results. `list()` and `search()` ar
 - `sortDir` The direction in which to order the results when sorting ("asc" or "desc").
 - `filters` An array of filters to apply to the results, to narrow what is returned. See the [Filters](Filters) page for more details.
 
-Some methods have default config settings, so check a method's documentation to see how it is configured.
+Different resources have different default settings, so check a method's documentation to see how it is configured.
 
 For example, by default, `games.list()` sorts the results by the number of user reviews, so that the most popular games are at the top of the results.
 
