@@ -11,4 +11,6 @@ gb.platforms.list(config, (err, res, json) => {
 });
 ```
 
-The `sortDir` property can be either `'asc'` or `'desc'`, for ascending or descending order. Keep in mind that not all fields are sortable for every resource. Double check the official API docs if you're uncertain.
+The `sortDir` property can be either `'asc'` or `'desc'`, for ascending or descending order.
+
+Keep in mind that not all fields are sortable for every resource. Double check the official API docs if you're uncertain.
