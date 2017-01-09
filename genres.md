@@ -1,15 +1,15 @@
 ## Methods
 
-- `get(genreId, config, callback)`
-- `list(config, callback)`
-- `search(query, config, callback)`
+- `get(genreId, [config], callback)`
+- `list([config], callback)`
+- `search(query, [config], callback)`
 
 ## Examples
 
 #### Get a single genre's details
 
 ```js
-gb.genres.get(1, {}, (err, res, json) => {
+gb.genres.get(1, (err, res, json) => {
   // Returns details for the "action" genre.
   console.log(json);
 });
@@ -18,7 +18,7 @@ gb.genres.get(1, {}, (err, res, json) => {
 #### Fetch a paginated list of genres
 
 ```js
-gb.genres.list({}, (err, res, json) => {
+gb.genres.list((err, res, json) => {
   console.log(json);
 });
 ```
@@ -26,7 +26,7 @@ gb.genres.list({}, (err, res, json) => {
 #### Search genres by name
 
 ```js
-gb.genres.search('adventure', {}, (err, res, json) => {
+gb.genres.search('adventure', (err, res, json) => {
   console.log(json);
 });
 ```

@@ -1,15 +1,15 @@
 ## Methods
 
-- `get(gameId, config, callback)`
-- `list(config, callback)`
-- `search(query, config, callback)`
+- `get(gameId, [config], callback)`
+- `list([config], callback)`
+- `search(query, [config], callback)`
 
 ## Examples
 
 #### Get a single game
 
 ```js
-gb.games.get(16909, {}, (err, res, json) => {
+gb.games.get(16909, (err, res, json) => {
   // Returns all details for Mass Effect.
   console.log(json);
 });
@@ -18,7 +18,7 @@ gb.games.get(16909, {}, (err, res, json) => {
 #### List all games
 
 ```js
-gb.games.list({}, (err, res, json) => {
+gb.games.list((err, res, json) => {
   console.log(json);
 });
 ```
@@ -26,7 +26,7 @@ gb.games.list({}, (err, res, json) => {
 #### Search games by name
 
 ```js
-gb.games.search('mass effect', {}, (err, res, json) => {
+gb.games.search('mass effect', (err, res, json) => {
   console.log(json);
 });
 ```
@@ -39,7 +39,7 @@ To list by multiple platforms, you can set `value` to an array of IDs, instead.
 // 159 is the ID of the Apple TV platform.
 const config = {
   filters: [
-    { field: 'platforms', value: 159 }
+    { field: 'platforms', value: [159] }
   ]
 };
 

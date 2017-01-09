@@ -1,15 +1,15 @@
 ## Methods
 
-- `get(personId, config, callback)`
-- `list(config, callback)`
-- `search(query, config, callback)`
+- `get(personId, [config], callback)`
+- `list([config], callback)`
+- `search(query, [config], callback)`
 
 ## Examples
 
 #### Get a single person's details
 
 ```js
-gb.people.get(2860, {}, (err, res, json) => {
+gb.people.get(2860, (err, res, json) => {
   // Returns details for Tim Schafer.
   console.log(json);
 });
@@ -18,7 +18,7 @@ gb.people.get(2860, {}, (err, res, json) => {
 #### Fetch a paginated list of people
 
 ```js
-gb.people.list({}, (err, res, json) => {
+gb.people.list((err, res, json) => {
   console.log(json);
 });
 ```
@@ -26,7 +26,7 @@ gb.people.list({}, (err, res, json) => {
 #### Search people by name
 
 ```js
-gb.people.search('will wright', {}, (err, res, json) => {
+gb.people.search('will wright', (err, res, json) => {
   console.log(json);
 });
 ```

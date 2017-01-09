@@ -1,15 +1,15 @@
 ## Methods
 
-- `get(characterId, config, callback)`
-- `list(config, callback)`
-- `search(query, config, callback)`
+- `get(characterId, [config], callback)`
+- `list([config], callback)`
+- `search(query, [config], callback)`
 
 ## Examples
 
 #### Get a single character
 
 ```js
-gb.characters.get(5, {}, (err, res, json) => {
+gb.characters.get(5, (err, res, json) => {
   // Returns details about Zelda.
   console.log(json.results);
 });
@@ -18,7 +18,7 @@ gb.characters.get(5, {}, (err, res, json) => {
 #### List all characters
 
 ```js
-gb.characters.list({}, (err, res, json) => {
+gb.characters.list( (err, res, json) => {
   console.log(json.results);
 });
 ```
@@ -26,7 +26,7 @@ gb.characters.list({}, (err, res, json) => {
 #### Search characters by name
 
 ```js
-gb.games.search('zelda', {}, (err, res, json) => {
+gb.games.search('zelda', (err, res, json) => {
   console.log(json);
 });
 ```

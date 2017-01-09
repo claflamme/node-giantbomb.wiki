@@ -2,16 +2,16 @@ Game ratings are the individual content ratings that are displayed on the boxes 
 
 ## Methods
 
-- `get(gameRatingId, config, callback)`
-- `list(config, callback)`
-- `search(query, config, callback)`
+- `get(gameRatingId, [config], callback)`
+- `list([config], callback)`
+- `search(query, [config], callback)`
 
 ## Examples
 
 #### Get a single game rating's details
 
 ```js
-gb.gameRatings.get(1, {}, (err, res, json) => {
+gb.gameRatings.get(1, (err, res, json) => {
   console.log(json);
 });
 ```
@@ -19,7 +19,7 @@ gb.gameRatings.get(1, {}, (err, res, json) => {
 #### Fetch a paginated list of game ratings
 
 ```js
-gb.gameRatings.list({}, (err, res, json) => {
+gb.gameRatings.list((err, res, json) => {
   console.log(json);
 });
 ```
@@ -27,7 +27,7 @@ gb.gameRatings.list({}, (err, res, json) => {
 #### Search game ratings by name
 
 ```js
-gb.gameRatings.search('esrb', {}, (err, res, json) => {
+gb.gameRatings.search('esrb', (err, res, json) => {
   console.log(json);
 });
 ```

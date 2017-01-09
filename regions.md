@@ -2,16 +2,16 @@ This resource represents the various licensing regions for games around the worl
 
 ## Methods
 
-- `get(regionId, config, callback)`
-- `list(config, callback)`
-- `search(query, config, callback)`
+- `get(regionId, [config], callback)`
+- `list([config], callback)`
+- `search(query, [config], callback)`
 
 ## Examples
 
 #### Get a single regions's details
 
 ```js
-gb.regions.get(1, {}, (err, res, json) => {
+gb.regions.get(1, (err, res, json) => {
   // Returns details for the US region.
   console.log(json);
 });
@@ -20,7 +20,7 @@ gb.regions.get(1, {}, (err, res, json) => {
 #### Fetch a list of regions
 
 ```js
-gb.regions.list({}, (err, res, json) => {
+gb.regions.list((err, res, json) => {
   console.log(json);
 });
 ```
@@ -28,7 +28,7 @@ gb.regions.list({}, (err, res, json) => {
 #### Search regions by name
 
 ```js
-gb.regions.search('australia', {}, (err, res, json) => {
+gb.regions.search('australia', (err, res, json) => {
   console.log(json);
 });
 ```

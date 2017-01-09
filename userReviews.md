@@ -2,15 +2,15 @@
 
 ## Methods
 
-- `get(userReviewId, config, callback)`
-- `list(config, callback)`
+- `get(userReviewId, [config], callback)`
+- `list([config], callback)`
 
 ## Examples
 
 #### Get a single user review by ID
 
 ```js
-gb.userReviews.get(7967, {}, (err, res, json) => {
+gb.userReviews.get(7967, (err, res, json) => {
   // Returns a user review for Freelancer.
   console.log(json);
 });
@@ -19,7 +19,7 @@ gb.userReviews.get(7967, {}, (err, res, json) => {
 #### List all user reviews
 
 ```js
-gb.userReviews.list({}, (err, res, json) => {
+gb.userReviews.list((err, res, json) => {
   console.log(json);
 });
 ```

@@ -2,15 +2,15 @@
 
 ## Methods
 
-- `get(reviewId, config, callback)`
-- `list(config, callback)`
+- `get(reviewId, [config], callback)`
+- `list([config], callback)`
 
 ## Examples
 
 #### Get a single review by ID
 
 ```js
-gb.reviews.get(250, {}, (err, res, json) => {
+gb.reviews.get(250, (err, res, json) => {
   // Returns a review for Darksiders.
   console.log(json);
 });
@@ -19,7 +19,7 @@ gb.reviews.get(250, {}, (err, res, json) => {
 #### List all reviews
 
 ```js
-gb.reviews.list({}, (err, res, json) => {
+gb.reviews.list((err, res, json) => {
   console.log(json);
 });
 ```

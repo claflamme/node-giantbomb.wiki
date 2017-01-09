@@ -1,15 +1,15 @@
 ## Methods
 
-- `get(ratingBoardId, config, callback)`
-- `list(config, callback)`
-- `search(query, config, callback)`
+- `get(ratingBoardId, [config], callback)`
+- `list([config], callback)`
+- `search(query, [config], callback)`
 
 ## Examples
 
 #### Get a single rating board's details
 
 ```js
-gb.ratingBoards.get(1, {}, (err, res, json) => {
+gb.ratingBoards.get(1, (err, res, json) => {
   // Returns details for the ESRB.
   console.log(json);
 });
@@ -18,7 +18,7 @@ gb.ratingBoards.get(1, {}, (err, res, json) => {
 #### Fetch a paginated list of rating boards
 
 ```js
-gb.ratingBoards.list({}, (err, res, json) => {
+gb.ratingBoards.list((err, res, json) => {
   console.log(json);
 });
 ```
@@ -26,7 +26,7 @@ gb.ratingBoards.list({}, (err, res, json) => {
 #### Search rating boards by name
 
 ```js
-gb.ratingBoards.search('esrb', {}, (err, res, json) => {
+gb.ratingBoards.search('esrb', (err, res, json) => {
   console.log(json);
 });
 ```
