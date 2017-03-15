@@ -24,4 +24,5 @@
   - [reviews](reviews)
   - [userReviews](userReviews)
   - [videos](videos)
-  - [videoTypes](videoTypes)
+  - [videoCategories](videoCategories)
+  - [videoShows](videoShows)
