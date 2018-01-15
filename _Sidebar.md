@@ -9,6 +9,7 @@
   - [characters](characters)
   - [companies](companies)
   - [concepts](concepts)
+  - [dlc](dlc)
   - [franchises](franchises)
   - [games](games)
   - [gameRatings](gameRatings)
